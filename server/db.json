@@ -1,0 +1,105 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "product_name": "Laptop Dell XPS 13",
+      "image": "https://example.com/dell-xps13.jpg",
+      "price": 32000,
+      "quantity": 10,
+      "created_at": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "product_name": "iPhone 15 Pro",
+      "image": "https://example.com/iphone15pro.jpg",
+      "price": 28000,
+      "quantity": 5,
+      "created_at": "2025-09-02"
+    },
+    {
+      "id": 3,
+      "product_name": "Samsung Galaxy S24",
+      "image": "https://example.com/galaxy-s24.jpg",
+      "price": 22000,
+      "quantity": 8,
+      "created_at": "2025-09-05"
+    },
+    {
+      "id": 4,
+      "product_name": "MacBook Air M3",
+      "image": "https://example.com/macbook-air-m3.jpg",
+      "price": 35000,
+      "quantity": 12,
+      "created_at": "2025-09-10"
+    },
+    {
+      "id": 5,
+      "product_name": "Tai nghe Sony WH-1000XM5",
+      "image": "https://example.com/sony-xm5.jpg",
+      "price": 8000,
+      "quantity": 20,
+      "created_at": "2025-09-15"
+    }
+  ],
+  "student": [
+    {
+      "id": 1,
+      "student_name": "Nguyen Van A",
+      "email": "vana@example.com",
+      "address": "Ha Noi",
+      "phone": "0123456789",
+      "status": true,
+      "created_at": "2025-09-01"
+    },
+    {
+      "id": 2,
+      "student_name": "Tran Thi B",
+      "email": "thib@example.com",
+      "address": "Hai Phong",
+      "phone": "0987654321",
+      "status": false,
+      "created_at": "2025-09-02"
+    },
+    {
+      "id": 3,
+      "student_name": "Le Van C",
+      "email": "vanc@example.com",
+      "address": "Da Nang",
+      "phone": "0909090909",
+      "status": true,
+      "created_at": "2025-09-03"
+    },
+    {
+      "id": 4,
+      "student_name": "Pham Thi D",
+      "email": "thid@example.com",
+      "address": "Hue",
+      "phone": "0911222333",
+      "status": true,
+      "created_at": "2025-09-04"
+    },
+    {
+      "id": 5,
+      "student_name": "Do Van E",
+      "email": "vane@example.com",
+      "address": "Sai Gon",
+      "phone": "0933444555",
+      "status": false,
+      "created_at": "2025-09-05"
+    }
+    {
+  "products": [
+    { "id": 1, "name": "Iphone 15", "price": 25000000 },
+    { "id": 2, "name": "Laptop Asus", "price": 18000000 }
+  ]
+}
+{
+  "students": [
+    { "id": 1, "name": "Nguyễn Văn A", "age": 20, "grade": "A" },
+    { "id": 2, "name": "Trần Thị B", "age": 22, "grade": "B" },
+    { "id": 3, "name": "Lê Văn C", "age": 19, "grade": "C" }
+  ]
+}
+
+  ]
+}

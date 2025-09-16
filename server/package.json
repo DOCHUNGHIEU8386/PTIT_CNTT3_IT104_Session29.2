@@ -1,0 +1,11 @@
+{
+  "name": "mock-server",
+  "version": "1.0.0",
+  "description": "Mock API dùng chung cho BT1 - BT7",
+  "scripts": {
+    "start": "json-server --watch db.json --port 8000"
+  },
+  "dependencies": {
+    "json-server": "^0.17.3"
+  }
+}
